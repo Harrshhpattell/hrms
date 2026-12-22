@@ -25,7 +25,7 @@ sed -i '/redis/d' ./Procfile
 sed -i '/watch/d' ./Procfile
 
 bench get-app erpnext
-bench get-app hrms
+bench get-app https://github.com/Harrshhpattell/hrms
 
 bench new-site hrms.localhost \
 --force \
